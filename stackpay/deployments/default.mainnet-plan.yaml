@@ -1,0 +1,39 @@
+---
+id: 0
+name: Mainnet deployment
+network: mainnet
+stacks-node: "https://api.hiro.so"
+bitcoin-node: "http://blockstack:blockstacksystem@bitcoin.blockstack.com:8332"
+plan:
+  batches:
+    - id: 0
+      transactions:
+        - contract-publish:
+            contract-name: architecture
+            expected-sender: SP17XF1J869JJZ32YG0S3QRJAJZVY5X2B95M0EZNA
+            cost: 110130
+            path: contracts/architecture.clar
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: architecturee
+            expected-sender: SP17XF1J869JJZ32YG0S3QRJAJZVY5X2B95M0EZNA
+            cost: 90770
+            path: contracts/architecturee.clar
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: processor
+            expected-sender: SP17XF1J869JJZ32YG0S3QRJAJZVY5X2B95M0EZNA
+            cost: 66270
+            path: contracts/processor.clar
+            anchor-block-only: true
+            clarity-version: 3
+        - contract-publish:
+            contract-name: processorrr
+            expected-sender: SP17XF1J869JJZ32YG0S3QRJAJZVY5X2B95M0EZNA
+            cost: 61360
+            path: contracts/processorrr.clar
+            anchor-block-only: true
+            clarity-version: 3
+      epoch: "3.1"
